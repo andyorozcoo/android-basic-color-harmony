@@ -1,7 +1,15 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.Androidbasiccolorharmony" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorCustom1">#4fd8eb</item>
+        <item name="colorOnCustom1">#00363d</item>
+        <item name="colorCustom1Container">#004f58</item>
+        <item name="colorOnCustom1Container">#97f0ff</item>
+        <item name="harmonizeCustom1">true</item>
+        <item name="colorCustom2">#5be14a</item>
+        <item name="colorOnCustom2">#003a00</item>
+        <item name="colorCustom2Container">#005300</item>
+        <item name="colorOnCustom2Container">#78ff57</item>
+        <item name="harmonizeCustom2">true</item>
     </style>
 </resources>

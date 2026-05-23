@@ -1,9 +1,28 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.Androidbasiccolorharmony" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorCustom1">#006876</item>
+        <item name="colorOnCustom1">#ffffff</item>
+        <item name="colorCustom1Container">#97f0ff</item>
+        <item name="colorOnCustom1Container">#001f24</item>
+        <item name="harmonizeCustom1">true</item>
+        <item name="colorCustom2">#016e00</item>
+        <item name="colorOnCustom2">#ffffff</item>
+        <item name="colorCustom2Container">#78ff57</item>
+        <item name="colorOnCustom2Container">#002200</item>
+        <item name="harmonizeCustom2">true</item>
     </style>
 
     <style name="Theme.Androidbasiccolorharmony" parent="Base.Theme.Androidbasiccolorharmony" />
+
+    <style name="AppTheme.Overlay" parent="Theme.Androidbasiccolorharmony">
+        <item name="colorCustom1">@color/harmonized_colorCustom1</item>
+        <item name="colorOnCustom1">@color/harmonized_colorOnCustom1</item>
+        <item name="colorCustom1Container">@color/harmonized_colorCustom1Container</item>
+        <item name="colorOnCustom1Container">@color/harmonized_colorOnCustom1Container</item>
+        <item name="colorCustom2">@color/harmonized_colorCustom2</item>
+        <item name="colorOnCustom2">@color/harmonized_colorOnCustom2</item>
+        <item name="colorCustom2Container">@color/harmonized_colorCustom2Container</item>
+        <item name="colorOnCustom2Container">@color/harmonized_colorOnCustom2Container</item>
+    </style>
 </resources>

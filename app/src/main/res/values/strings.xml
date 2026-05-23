@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">android-basic-color-harmony</string>
+    <string name="transit_section_title">Public transit</string>
+    <string name="transit_section_subtitle">Bus and train cards use harmonized custom colors that adapt to Material You, light theme, and dark theme.</string>
 </resources>

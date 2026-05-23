@@ -2,4 +2,14 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="custom1">#1AC9E0</color>
+    <color name="custom2">#32D312</color>
+    <color name="harmonized_colorCustom1">#006876</color>
+    <color name="harmonized_colorOnCustom1">#FFFFFF</color>
+    <color name="harmonized_colorCustom1Container">#97F0FF</color>
+    <color name="harmonized_colorOnCustom1Container">#001F24</color>
+    <color name="harmonized_colorCustom2">#016E00</color>
+    <color name="harmonized_colorOnCustom2">#FFFFFF</color>
+    <color name="harmonized_colorCustom2Container">#78FF57</color>
+    <color name="harmonized_colorOnCustom2Container">#002200</color>
 </resources>
